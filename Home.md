@@ -2,9 +2,7 @@
 
 This repository contains the code for building a Netflix-inspired home page using HTML and CSS. The project aims to recreate the visual design and layout of the Netflix home page, providing a starting point for creating similar interfaces or learning web development techniques.
 # SCREENSHOTS
-![HOMEPAGE](https://miro.medium.com/v2/resize:fit:1400/1*-pY1CWn_vMe59JTGscpxcA.png)
-![IMAGE](https://assets.nflxext.com/ffe/siteui/acquisition/ourStory/fuji/desktop/tv.png)
-
+![IMAGE](https://miro.medium.com/v2/resize:fit:1400/1*-pY1CWn_vMe59JTGscpxcA.png)
 # FEATURES
 
 *     Responsive design: The web page adapts to different screen sizes, ensuring a consistent user experience on desktop and mobile devices.
